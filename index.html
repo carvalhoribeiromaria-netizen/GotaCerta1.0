@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Gota Certa | Irrigação Inteligente</title>
+
+  <meta name="description" content="Site educativo sobre irrigação, uso consciente da água e economia na agricultura.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+</a>
+
+  <header class="hero" id="inicio">
+    <nav class="menu">
+      <h2 class="logo">💧 Gota Certa</h2>
+
+      <ul>
+        <li><a href="#inicio">Início</a></li>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#beneficios">Benefícios</a></li>
+        <li><a href="#calculadora">Calculadora</a></li>
+        <li><a href="#galeria">Galeria</a></li>
+      </ul>
+    </nav>
+
+    <div class="hero-content">
+      <h1>Gota Certa</h1>
+      <p>Irrigação inteligente para economizar água e cuidar melhor das plantações.</p>
+      <a href="#sobre" class="btn">Conheça o projeto</a>
+    </div>
+  </header>
+
+  <main>
+
+    <section id="sobre" class="section">
+      <div class="container">
+        <h2>Sobre o Projeto</h2>
+
+        <p>
+          O <strong>Gota Certa</strong> é um site educativo sobre irrigação e uso consciente da água.
+          O objetivo é mostrar a importância de utilizar a água de forma correta na agricultura,
+          evitando desperdícios e ajudando no desenvolvimento das plantas.
+        </p>
+
+        <p>
+          A irrigação é muito importante principalmente em períodos de pouca chuva.
+          Quando feita da maneira certa, ela mantém o solo úmido, melhora a produção agrícola
+          e contribui para uma agricultura mais sustentável.
+        </p>
+      </div>
+    </section>
+
+    <section class="section destaque">
+      <div class="container grid-2">
+        <div>
+          <h2>O que é Irrigação?</h2>
+
+          <p>
+            Irrigação é uma técnica utilizada para levar água até as plantas quando a chuva
+            não é suficiente. Ela pode ser feita de várias formas, como por gotejamento,
+            aspersão ou canais.
+          </p>
+
+          <p>
+            O uso correto da irrigação ajuda a economizar água, melhora o crescimento das plantas
+            e reduz perdas na produção.
+          </p>
+        </div>
+
+       <div class="image-card">
+  <img src="assets/img/fundo-irrigação .jpg" alt="Imagem de irrigação no campo" loading="lazy">
+
+</div>
+
+<section>
+  <h2>O que é uma irrigação?</h2>
+
+  <video controls style="width: 100%; max-width: 560px; height: 300px; border-radius: 12px;">
+    <source src="assets/img/o-que-e-uma-irrigacao.mp4" type="video/mp4">
+    Seu navegador não suporta vídeo.
+  </video>
+</section>
+
+
+      </div>
+    </section>
+
+    <section id="beneficios" class="section">
+      <div class="container">
+        <h2>Benefícios da Irrigação Correta</h2>
+
+        <div class="cards">
+          <article class="card">
+            <h3>💧 Economia de Água</h3>
+            <p>
+              A irrigação planejada usa somente a quantidade necessária de água,
+              evitando desperdícios.
+            </p>
+          </article>
+
+          <article class="card">
+            <h3>🌱 Plantas Mais Saudáveis</h3>
+            <p>
+              Com a quantidade certa de água, as plantas crescem melhor e ficam mais resistentes.
+            </p>
+          </article>
+
+          <article class="card">
+            <h3>🌎 Sustentabilidade</h3>
+            <p>
+              O uso consciente da água ajuda a preservar o meio ambiente e os recursos naturais.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="calculadora" class="section calculadora-section">
+      <div class="container">
+        <h2>Calculadora de Economia de Água</h2>
+
+        <p class="intro">
+          Preencha os dados abaixo para calcular uma estimativa de quanto de água pode ser poupada
+          usando uma irrigação mais eficiente.
+        </p>
+
+        <div class="calculadora">
+          <div class="campo">
+            <label for="area">Área irrigada em metros quadrados:</label>
+            <input type="number" id="area" placeholder="Exemplo: 100">
+          </div>
+
+          <div class="campo">
+            <label for="agua">Água usada por metro quadrado em cada irrigação:</label>
+            <input type="number" id="agua" placeholder="Exemplo: 5">
+            <small>Informe o valor em litros.</small>
+          </div>
+
+          <div class="campo">
+            <label for="vezes">Quantidade de irrigações por semana:</label>
+            <input type="number" id="vezes" placeholder="Exemplo: 3">
+          </div>
+
+          <div class="campo">
+            <label for="economia">Tipo de melhoria na irrigação:</label>
+            <select id="economia">
+              <option value="20">Melhor horário de irrigação - economia de 20%</option>
+              <option value="30">Aspersão eficiente - economia de 30%</option>
+              <option value="40">Controle de umidade do solo - economia de 40%</option>
+              <option value="50">Irrigação por gotejamento - economia de 50%</option>
+            </select>
+          </div>
+
+          <button onclick="calcularEconomia()" class="btn-calcular">
+            Calcular economia
+          </button>
+
+          <div id="resultado" class="resultado">
+            Preencha os dados para ver o resultado.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="galeria" class="section galeria-section">
+  <div class="container">
+    <h2>Galeria de Imagens</h2>
+
+    <p class="intro">
+      Espaço para imagens sobre irrigação, agricultura, economia de água e sustentabilidade.
+    </p>
+
+    <div class="galeria">
+      <figure>
+        <img src="assets/img/fundo-irrigação .jpg" alt="Irrigação no campo" loading="lazy">
+        <figcaption>Irrigação no campo</figcaption>
+      </figure>
+
+      <figure>
+        <img src="./assets/img/imagem2-.jpg" alt="Uso consciente da água" loading="lazy">
+        <figcaption>Uso consciente da água</figcaption>
+      </figure>
+
+      <figure>
+        <img src="./assets/img/imagem3-.jpg" alt="Plantação saudável" loading="lazy">
+        <figcaption>Plantas saudáveis</figcaption>
+      </figure>
+
+      <figure>
+        <img src="./assets/img/imagem4-.jpg" alt="Agricultura sustentável" loading="lazy">
+        <figcaption>Agricultura sustentável</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+
+    <section class="section dicas">
+      <div class="container">
+        <h2>Dicas para Economizar Água</h2>
+
+        <ul>
+          <li>Evite irrigar nos horários de sol muito forte.</li>
+          <li>Prefira irrigar pela manhã ou no fim da tarde.</li>
+          <li>Observe a umidade do solo antes de irrigar novamente.</li>
+          <li>Conserte vazamentos em mangueiras e sistemas de irrigação.</li>
+          <li>Use técnicas mais eficientes, como irrigação por gotejamento.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section chamada-final">
+      <div class="container">
+        <h2>Cada gota faz diferença</h2>
+
+        <p>
+          Economizar água é cuidar do futuro. Com pequenas atitudes e técnicas corretas,
+          é possível produzir melhor e preservar o meio ambiente.
+        </p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>💧 Gota Certa - Projeto Agrinho 2026
+    Agro forte, futuro sustentável: equilíbrio entre produção e meio ambiente
+    </p>
+    <p>Colégio Estadual Desembargador A. F. F. da Costa</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
